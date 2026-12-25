@@ -9,7 +9,7 @@
 [![Rust](https://img.shields.io/badge/rust-1.75%2B-orange.svg)](https://www.rust-lang.org/)
 
 Companion repository for the **IAC from Zero** Coursera course — course 21 of
-the [Rust for Data Engineering](https://www.coursera.org/specializations/rust-for-data-engineering)
+the [Rust for Data Engineering](https://www.coursera.org/specializations/rust)
 specialization.
 
 Twelve side-by-side demos that teach IAC fundamentals by pairing one OpenTofu
