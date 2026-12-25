@@ -37,7 +37,7 @@ jobs:
       - name: Install forjar
         run: |
           if ! command -v forjar >/dev/null 2>&1; then
-            cargo install forjar --locked
+            cargo install forjar --locked --version 1.33.0
           fi
           forjar --version
 
